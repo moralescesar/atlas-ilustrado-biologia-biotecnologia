@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si utilizas este atlas web, sus fichas o sus ilustraciones originales, por favor cítalo como se indica a continuación."
+title: "Atlas Ilustrado de Biología y Biotecnología"
+version: "1.0"
+date-released: 2026-12-30
+authors:
+  - family-names: "Morales Acuña"
+    given-names: "César Stalin"
+    affiliation: "Universidad Nacional José Faustino Sánchez Carrión (UNJFSC)"
+url: "https://TU-USUARIO.github.io/atlas-ilustrado-biologia-biotecnologia/"
+license: "CC-BY-NC-4.0"
